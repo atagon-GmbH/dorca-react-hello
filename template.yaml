@@ -1,0 +1,9 @@
+Version: '2.3'
+Cluster: dorca.dev
+description: Minimal React demo
+Resources:
+  react-hello:
+    type: react
+    source: ./
+    region: HEL
+    size: sm
